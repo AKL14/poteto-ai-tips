@@ -9,8 +9,8 @@
 | 来源账号 | [@poteto](https://x.com/poteto) / lauren |
 | X user_id | 2832427459 |
 | 最后更新日期 | 2027-01-01 |
-| 已覆盖的最新帖 ID | 2139142978375463208（2027-01-01 16:33 MST） |
-| 收录条数 | 58 条 |
+| 已覆盖的最新帖 ID | 2139152560208703686（2027-01-01 17:11 MST） |
+| 收录条数 | 59 条 |
 
 ## 目录
 
@@ -65,7 +65,7 @@
   - [A8 · pstack 上手：按预算配置，只在需要严谨时启用](#a8--pstack-上手按预算配置只在需要严谨时启用)
   - [A9 · 多个并行项目时，用 /bro 快速补课](#a9--多个并行项目时用-bro-快速补课)
   - [A10 · 定期找出仍需人工审查的瓶颈](#a10--定期找出仍需人工审查的瓶颈)
-- [Bot 协作与自动化（12 条）](#bot-协作与自动化12-条)
+- [Bot 协作与自动化（13 条）](#bot-协作与自动化13-条)
   - [B1 · 先接好常用应用，先用一个 Bot](#b1--先接好常用应用先用一个-bot)
   - [B2 · 创建高质量 Bot 的做法](#b2--创建高质量-bot-的做法)
   - [B3 · 例行任务、脚本化与像管理者一样思考](#b3--例行任务脚本化与像管理者一样思考)
@@ -78,6 +78,7 @@
   - [B10 · 用两个团队 Bot 自动化发布和 QA](#b10--用两个团队-bot-自动化发布和-qa)
   - [B11 · 多人协作的 multiplayer 项目](#b11--多人协作的-multiplayer-项目)
   - [B12 · 用例行任务为“外层循环”收集上下文](#b12--用例行任务为外层循环收集上下文)
+  - [B13 · 推理模式分级路由：默认 medium，并让 Projects 协调者按规则派发](#b13--推理模式分级路由默认-medium并让-projects-协调者按规则派发)
 - [主要来源](#主要来源)
 
 ## 高频心法速查表
@@ -891,7 +892,7 @@ Push to the limits of physics. On hot paths and scale, never accept the first wo
 - **来源：** 帖子
 - **原帖：** [https://x.com/poteto/status/2125657724126138682](https://x.com/poteto/status/2125657724126138682)
 
-## Bot 协作与自动化（12 条）
+## Bot 协作与自动化（13 条）
 
 ### B1 · 先接好常用应用，先用一个 Bot
 
@@ -1092,6 +1093,22 @@ I want you to think about how you can take this over completely from me. Before 
 - **发布日期：** 2026-08-19（MST）
 - **来源：** 帖子
 - **原帖：** [https://x.com/poteto/status/2090141955695198633](https://x.com/poteto/status/2090141955695198633)
+
+### B13 · 推理模式分级路由：默认 medium，并让 Projects 协调者按规则派发
+
+**技巧要点：** 面对不同难度的任务不必一味开最高推理档位。她的默认策略是按任务难度分级路由，并可以直接把这个规则交给 Grok Build Projects 的协调者（coordinator），在派发子 Agent 时自动套用。
+
+**具体怎么做：**
+
+1. 日常任务默认使用 medium 推理模式
+2. 只有真正困难的任务才切到 high
+3. 需要最强算力/全力输出时（例如写实 3D 渲染这类高难任务）再使用 max
+4. 在 Grok Build Projects 中，直接告诉你的协调者（coordinator）在派发 Agent 时按这套 medium / high / max 路由规则执行
+
+- **适用场景：** 权衡推理成本、速度与输出质量时；在 Grok Build Projects 里用协调者批量派发多 Agent 任务时
+- **发布日期：** 2027-01-01（MST）
+- **来源：** 回复
+- **原帖：** [https://x.com/poteto/status/2139152560208703686](https://x.com/poteto/status/2139152560208703686)
 
 ## 主要来源
 
